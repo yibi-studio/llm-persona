@@ -1,0 +1,4 @@
+interface:
+  display_name: "LLM Persona"
+  short_description: "Run tool-free LLM personas with local references"
+  default_prompt: "Use $llm-persona to answer this prompt through a selected tool-free persona model."
